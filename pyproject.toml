@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bbcovercheck-reference"
+version = "0.1.0"
+description = "Reference checker for cyclic CSS code dimensions and logical witnesses"
+requires-python = ">=3.10"
+dependencies = []
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.scripts]
+bbcovercheck-reference = "bbcovercheck_reference.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
